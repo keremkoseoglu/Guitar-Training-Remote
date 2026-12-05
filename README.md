@@ -1,5 +1,7 @@
 # Guitar Training Remote
 
+Note that this project is replaced by https://github.com/keremkoseoglu/GTR-AI .
+
 Guitar Training Remote generates randomized, customizable instrument routines for smarter daily practice.
 
 I write this Python application for my own bass guitar practice needs. It can be
